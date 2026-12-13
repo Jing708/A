@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="zh-Hant">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2"><meta name="description" content="Style Me 為每天的穿搭多一點靈感。"><title>Style Me｜每日穿搭提案</title><link rel="stylesheet" href="./styles.css"></head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f7f6f2"><meta name="description" content="Style Me 為每天的穿搭多一點靈感。"><title>Style Me｜每日穿搭提案</title><link rel="stylesheet" href="./styles.css"><link rel="stylesheet" href="./assistant.css"></head>
 <body>
 <div class="layout">
 <aside class="sidebar">
@@ -12,10 +12,10 @@
   <div class="side-footer">STYLE ME　·　日常穿搭夥伴</div>
 </aside>
 <main>
-<header class="topbar"><div class="crumb">STYLE ME <b>/</b> <strong id="crumb">今日穿搭</strong></div><div class="top-actions"><span class="demo"><i></i> 示範資料</span><button class="user" id="loginButton"><span id="avatar">M</span><b id="loginLabel">訪客體驗</b>⌄</button></div></header>
+<header class="topbar"><div class="crumb">STYLE ME <b>/</b> <strong id="crumb">今日穿搭</strong></div><div class="top-actions"><span class="demo" id="dataStatus"><i></i> 本機示範資料</span><button class="user" id="loginButton"><span id="avatar">M</span><b id="loginLabel">訪客體驗</b>⌄</button></div></header>
 <div class="page" id="page" tabindex="-1"></div>
 </main>
 </div>
 <nav class="mobile-nav"><button class="active" data-page="today"><span>✳</span>今天</button><button data-page="wardrobe"><span>▧</span>衣櫃</button><button data-page="saved"><span>♡</span>收藏</button><button data-page="settings"><span>⚙</span>設定</button></nav>
-<div id="modal"></div><div class="toasts" id="toasts" aria-live="polite"></div><script src="./app.js" defer></script>
+<div id="modal"></div><div class="toasts" id="toasts" aria-live="polite"></div><script type="module" src="./app.js"></script><script type="module" src="./assistant.js"></script>
 </body></html>
