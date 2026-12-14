@@ -1,4 +1,4 @@
-import { firebaseConfig } from "./firebase-config.js";
+import { firebaseConfig } from "./firebase-config.js?v=api-key-20261214-1";
 
 const sdkBase = "https://www.gstatic.com/firebasejs/11.10.0";
 const isConfigured = Object.values(firebaseConfig).every(value =>
