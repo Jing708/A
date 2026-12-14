@@ -46,7 +46,8 @@ async function createClient() {
     return {
       ready: true,
       watchAuth: callback => authSdk.onAuthStateChanged(auth, callback),
-      signIn: () => authSdk.signInWithPopup(auth, provider),
+      signIn: () => authSdk.signInWithRedirect(auth, provider),
+      completeSignInRedirect: () => authSdk.getRedirectResult(auth),
       signOut: () => authSdk.signOut(auth),
       saveState,
       loadState
